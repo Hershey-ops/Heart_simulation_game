@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CARDiosurgeon - Heart Surgery Simulation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="logo">
+        <span class="logo-icon">🫀</span>
+        <span class="logo-text">CARDiosurgeon</span>
+      </div>
+      <ul class="nav-menu">
+        <li><a href="index.html" class="active">Simulation</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="guide.html">Guide</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Top Bar -->
+  <div id="top-bar">
+    <h1>CARDIAC INTERVENTION SIMULATOR</h1>
+    <p id="status-text">Select a condition to begin</p>
+  </div>
+
+  <!-- Main Container -->
+  <div class="main-container">
+
+  <!-- Left Panel: Condition Selector -->
+  <div id="condition-panel">
+    <h3>SELECT CONDITION</h3>
+    <button class="condition-btn" onclick="setCondition('healthy')">Healthy</button>
+    <button class="condition-btn" onclick="setCondition('partial')">Partial Blockage</button>
+    <button class="condition-btn" onclick="setCondition('severe')">Severe MI</button>
+    <button id="reset-btn" class="hidden" onclick="resetSimulation()">RESET</button>
+  </div>
+
+  <!-- Center: Heart Display -->
+  <div id="heart-container">
+    <img id="heart-image" src="assets/healthy-heart.gif" alt="Heart Model">
+      <!-- Plaque overlay moved to match actual plaque in image -->
+      <div id="plaque-overlay" style="display:none; position:absolute; left:66%; top:70%; width:40px; height:40px; background:rgba(255,200,0,0.7); border-radius:50%; border:2px solid #b22222; z-index:10; pointer-events:auto;"></div>
+    <svg id="heart-marks" style="position: absolute; width: 100%; height: 100%; pointer-events: none;"></svg>
+    
+    <!-- Safe Zones (invisible overlays) -->
+    <div id="safe-zone-coronary" class="zone safe-zone"></div>
+    <div id="safe-zone-graft" class="zone safe-zone hidden"></div>
+    
+    <!-- Danger Zones (invisible overlays) -->
+    <div id="danger-zone-atrium-left" class="zone danger-zone"></div>
+    <div id="danger-zone-atrium-right" class="zone danger-zone"></div>
+    <div id="danger-zone-ventricles" class="zone danger-zone"></div>
+  </div>
+
+  <!-- Right Panel: Tool Inventory -->
+  <div id="tool-panel">
+    <h3>TOOLS</h3>
+    <div id="tool-inventory" class="tools-grid"></div>
+  </div>
+
+  <!-- Bottom Center: ECG Panel -->
+  <div id="ecg-panel" class="hidden">
+    <h3>ECG MONITOR</h3>
+    <div id="ecg-display">
+      <svg width="300" height="150" id="ecg-graph">
+        <line x1="0" y1="75" x2="300" y2="75" stroke="green" stroke-width="1" opacity="0.5"/>
+      </svg>
+    </div>
+  </div>
+
+  <!-- Bottom Right: Timer -->
+  <div id="timer-display">
+    <span id="timer">03:00</span>
+  </div>
+
+  <!-- Alert Banner (Full Screen) -->
+  <div id="alert-banner" class="hidden">
+    <div id="alert-content">ALERT</div>
+  </div>
+
+  <!-- Certificate Modal -->
+  <div id="certificate-modal" class="modal hidden">
+    <div class="modal-content">
+      <h2>CERTIFICATE OF COMPLETION</h2>
+      <p>Successful Coronary Intervention</p>
+      <p id="cert-date"></p>
+      <button onclick="resetSimulation()">TRY AGAIN</button>
+    </div>
+  </div>
+
+  <!-- Active Tool Cursor -->
+  <div id="active-tool" class="hidden"></div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

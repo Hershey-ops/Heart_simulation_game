@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>User Guide - CARDiosurgeon</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="logo">
+        <span class="logo-icon">🫀</span>
+        <span class="logo-text">CARDiosurgeon</span>
+      </div>
+      <ul class="nav-menu">
+        <li><a href="index.html">Simulation</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="guide.html" class="active">Guide</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <div class="page-container">
+    <h1 class="page-title">User Guide</h1>
+
+    <div class="content-section">
+      <h2>Getting Started</h2>
+      <p>
+        Follow these steps to begin your cardiac intervention simulation:
+      </p>
+      <ol style="color: #ddd; line-height: 2;">
+        <li>Go to the <a href="index.html" style="color: #ff6b6b; text-decoration: none;">Simulation</a> page</li>
+        <li>Choose a cardiac condition from the left panel</li>
+        <li>Read the on-screen instructions and monitor the timer</li>
+        <li>Select and use tools in the correct sequence</li>
+        <li>Complete all required steps before time runs out</li>
+      </ol>
+    </div>
+
+    <div class="content-section">
+      <h2>Understanding the Interface</h2>
+      <p><strong>Left Panel (Condition Selector):</strong> Choose between Healthy, Partial Blockage, or Severe MI scenarios. Each has different tools and time limits.</p>
+      <p><strong>Center (Heart Display):</strong> The main cardiac visualization showing the current condition. The heart animates subtly to indicate ongoing activity.</p>
+      <p><strong>Right Panel (Tool Inventory):</strong> Available surgical/interventional tools specific to your chosen scenario. Click to select and drag to deploy.</p>
+      <p><strong>Top Status Bar:</strong> Shows the current scenario and your progress.</p>
+      <p><strong>Bottom ECG Monitor:</strong> Real-time cardiac rhythm display (appears after selecting a condition).</p>
+      <p><strong>Bottom-Right Timer:</strong> Countdown timer. Changes color as time runs low. Color progression: Green → Yellow → Red</p>
+    </div>
+
+    <div class="content-section">
+      <h2>Scenario 1: Healthy Heart</h2>
+      <p><strong>Objective:</strong> Observe normal cardiac function (no intervention required)</p>
+      <p><strong>Time Limit:</strong> 3 minutes observation period</p>
+      <p><strong>Learning Focus:</strong> Understand baseline normal physiology before learning pathology</p>
+    </div>
+
+    <div class="content-section">
+      <h2>Scenario 2: Partial Blockage (PCI)</h2>
+      <p><strong>Objective:</strong> Restore blood flow using percutaneous coronary intervention</p>
+      <p><strong>Time Limit:</strong> 3 minutes</p>
+      <p><strong>Tools Available:</strong></p>
+      <ul>
+        <li>Catheter - Initial vascular access and artery navigation</li>
+        <li>Balloon - Plaque compression and artery dilation</li>
+        <li>Stent - Maintain artery patency and prevent restenosis</li>
+      </ul>
+      <p><strong>Correct Sequence:</strong> Catheter → Balloon → Stent</p>
+      <p><strong>Important:</strong> Follow the sequence exactly. Using tools out of order triggers an alert.</p>
+    </div>
+
+    <div class="content-section">
+      <h2>Scenario 3: Severe MI (CABG)</h2>
+      <p><strong>Objective:</strong> Establish alternative blood supply route using coronary artery bypass</p>
+      <p><strong>Time Limit:</strong> 4 minutes (more complex procedure)</p>
+      <p><strong>Tools Available:</strong></p>
+      <ul>
+        <li>Clamp - Isolate and control affected vessel</li>
+        <li>Retractor - Expose surgical field</li>
+        <li>Suture - Complete vascular anastomosis</li>
+      </ul>
+      <p><strong>Correct Sequence:</strong> Clamp → Retractor (Access) → Suture (Repair)</p>
+      <p><strong>Surgical Notes:</strong> CABG is more time-intensive than PCI. Careful planning and precision are critical.</p>
+    </div>
+
+    <div class="content-section">
+      <h2>How to Use Tools</h2>
+      <ol style="color: #ddd; line-height: 2;">
+        <li>Click on a tool in the right panel to activate it</li>
+        <li>Your cursor becomes a targeting reticle</li>
+        <li>Drag the tool over the safe zone on the heart (indicated by green dashed border)</li>
+        <li>Release the mouse to deploy the tool</li>
+        <li>Success messages confirm correct placement</li>
+        <li>Error alerts notify you of mistakes</li>
+      </ol>
+    </div>
+
+    <div class="content-section">
+      <h2>Alert System</h2>
+      <p><strong>Success (Green):</strong> "✓ [STEP] SUCCESSFUL" - You've completed a procedure step correctly</p>
+      <p><strong>Wrong Zone (Red):</strong> "ALERT: DANGER ZONE" - Tool placement caused damage. Avoid atrium, ventricles, and major vessels.</p>
+      <p><strong>Wrong Sequence (Red):</strong> "ALERT: WRONG STEP ORDER" - Follow the procedure sequence. Use tools in the correct order.</p>
+      <p><strong>Overtime (Red):</strong> "ALERT! OVERTIME - PATIENT IN SHOCK" - Time expired. The procedure wasn't completed in time.</p>
+    </div>
+
+    <div class="content-section">
+      <h2>Winning Conditions</h2>
+      <p>
+        Complete all required procedural steps in the correct sequence before the timer expires. On success:
+      </p>
+      <ul>
+        <li>Timer stops</li>
+        <li>Success message displays</li>
+        <li>Certificate of Completion is awarded</li>
+        <li>You can reset and try another scenario</li>
+      </ul>
+    </div>
+
+    <div class="content-section">
+      <h2>Tips for Success</h2>
+      <ul>
+        <li><strong>Read carefully:</strong> Understand the scenario before acting</li>
+        <li><strong>Plan ahead:</strong> Know the correct tool sequence before starting</li>
+        <li><strong>Be precise:</strong> Avoid danger zones. Stay within safe zones.</li>
+        <li><strong>Manage time:</strong> Watch the timer. Don't rush, but don't hesitate either.</li>
+        <li><strong>Learn from mistakes:</strong> Each alert is a teaching moment. Understand why you failed.</li>
+        <li><strong>Practice:</strong> Repeat scenarios to improve speed and confidence</li>
+      </ul>
+    </div>
+
+    <div class="content-section">
+      <h2>Troubleshooting</h2>
+      <p><strong>Tools not appearing?</strong> Make sure you've selected a scenario first (click a condition button).</p>
+      <p><strong>Timer not counting down?</strong> The timer starts when you first use a tool. Click a tool button to activate it.</p>
+      <p><strong>Tools not responding?</strong> Ensure you're clicking on the correct safe zones. The green dashed areas on the heart are drop zones.</p>
+      <p><strong>Stuck?</strong> Click the RESET button to start over with the same scenario.</p>
+    </div>
+
+    <div class="content-section">
+      <h2>Educational Resources</h2>
+      <p>
+        Before using this simulator, consider reviewing:
+      </p>
+      <ul>
+        <li>Basic cardiac anatomy and physiology</li>
+        <li>Pathophysiology of myocardial infarction</li>
+        <li>PCI (Percutaneous Coronary Intervention) procedures</li>
+        <li>CABG (Coronary Artery Bypass Graft) surgery</li>
+        <li>ECG interpretation and cardiac monitoring</li>
+      </ul>
+    </div>
+
+  </div>
+
+</body>
+</html>
